@@ -1,6 +1,5 @@
 ## Лабораторная №5.Разработка UML Use Case для процесса "Взаимодействие с арендатором".
-<img src="https://user-images.githubusercontent.com/91866771/202729864-65d2761c-5e50-432e-8e82-c97c58ee952d.png" width="500">
-
+<img src="https://user-images.githubusercontent.com/91866771/202730579-2c9a904e-3fa3-4b55-95ac-6c8aec533b3e.png" width="500">
 
 ### 1. Идентификатор прецедента
 
