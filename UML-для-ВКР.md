@@ -77,6 +77,6 @@ CRM-система учета аренды торговых площадей
 ## Лабораторная №7. Описание процесса в формате UML (Component)
 <img src="https://user-images.githubusercontent.com/91866771/202718632-57c7a07e-258f-4e95-8354-cd4c051d2950.png" width="500">
 
-### Диаграмма вариантов использования всего приложения (UML USE CASE)
+## Диаграмма вариантов использования всего приложения (UML USE CASE)
 <img src="https://user-images.githubusercontent.com/91866771/202720653-23527557-6c34-4a59-aeb3-6c7f586c4e06.png" width="700">
 
