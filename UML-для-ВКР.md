@@ -76,7 +76,7 @@ CRM-система учета аренды торговых площадей
 ![image](https://user-images.githubusercontent.com/91866771/202722192-65e04176-75a9-45b0-9a68-c37bb60dcd6c.png)
 
 
-Описание процесса в формате UML (Component)
+## Описание процесса в формате UML (Component)
 <img src="https://user-images.githubusercontent.com/91866771/202718632-57c7a07e-258f-4e95-8354-cd4c051d2950.png" width="500">
 
 ## Диаграмма вариантов использования всего приложения (UML USE CASE)
