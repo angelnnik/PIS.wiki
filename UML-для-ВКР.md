@@ -71,9 +71,12 @@ CRM-система учета аренды торговых площадей
 ## Лабораторная №6. Описание процесса в формате UML (Sequence)
 ### Название прецедента  
 Оформление заявки потенциальным клиентом
-![image](https://user-images.githubusercontent.com/91866771/202718944-c81391eb-00b8-4cf1-9c49-c9f4a0ae26fa.png)
+![image](https://user-images.githubusercontent.com/91866771/202722192-65e04176-75a9-45b0-9a68-c37bb60dcd6c.png)
+
+
 ## Лабораторная №7. Описание процесса в формате UML (Component)
-![image](https://user-images.githubusercontent.com/91866771/202718632-57c7a07e-258f-4e95-8354-cd4c051d2950.png)
+<img src="https://user-images.githubusercontent.com/91866771/202718632-57c7a07e-258f-4e95-8354-cd4c051d2950.png" width="500">
 
 ### Диаграмма вариантов использования всего приложения (UML USE CASE)
-![image](https://user-images.githubusercontent.com/91866771/202720653-23527557-6c34-4a59-aeb3-6c7f586c4e06.png)
+<img src="https://user-images.githubusercontent.com/91866771/202720653-23527557-6c34-4a59-aeb3-6c7f586c4e06.png" width="700">
+
