@@ -65,7 +65,7 @@ CRM-система учета аренды торговых площадей
 ## Лабораторная №6. Заполнение личной страницы, разработка UML Class.
 ![image](https://user-images.githubusercontent.com/91866771/202846951-861f6258-50b1-4577-bc94-695375f3f9e4.png)
 
-![image](https://user-images.githubusercontent.com/91866771/202848647-def84a81-caa8-47a3-a573-abecbd043484.png)
+![image](https://user-images.githubusercontent.com/91866771/202848749-d629f2bc-fe19-449d-ab2c-863b65b918d3.png)
 
 
 
