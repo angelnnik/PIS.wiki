@@ -70,8 +70,8 @@ CRM-система учета аренды торговых площадей
 
 ## Лабораторная №6. Разработка UML Class.
 ### Диаграмма потоков
+![image](https://user-images.githubusercontent.com/91866771/203971210-bcd80060-9063-421a-86e6-f6c0222da986.png)
 
-![image](https://user-images.githubusercontent.com/91866771/202846951-861f6258-50b1-4577-bc94-695375f3f9e4.png)
 
 ### Диаграмма ролей
 
